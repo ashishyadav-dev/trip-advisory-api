@@ -2,6 +2,11 @@
 
 An async **FastAPI** + **LangGraph** + **Google Gemini** backend that fetches live weather data for any destination using Open-Meteo and generates personalized packing lists and travel safety advisories.
 
+## Live Deployment (Railway)
+
+- **Base URL:** https://trip-advisory-api-production.up.railway.app
+- **Swagger UI:** https://trip-advisory-api-production.up.railway.app/docs
+
 ## Features
 
 - **Async Weather Integration (`weather_service.py`):** Uses `httpx.AsyncClient` to geocode a city and fetch live temperature and windspeed from the Open-Meteo API.
