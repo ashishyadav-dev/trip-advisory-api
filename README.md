@@ -6,6 +6,23 @@ An async **FastAPI** + **LangGraph** + **Google Gemini** backend that fetches li
 
 - **Base URL:** https://trip-advisory-api-production.up.railway.app
 - **Swagger UI:** https://trip-advisory-api-production.up.railway.app/docs
+- **OpenAPI JSON:** https://trip-advisory-api-production.up.railway.app/openapi.json
+
+## API Endpoints
+
+| Method | Path | Description |
+|--------|------|-------------|
+| `POST` | `/advisory` | Fetch live Open-Meteo weather & generate LangGraph + Gemini packing list and travel advisory |
+| `GET` | `/docs` | Interactive Swagger UI |
+| `GET` | `/openapi.json` | OpenAPI 3 specification |
+
+### Quick `curl` Example (Live API)
+
+```bash
+curl -X POST https://trip-advisory-api-production.up.railway.app/advisory \
+  -H "Content-Type: application/json" \
+  -d '{"city": "Manali", "days": 5}'
+```
 
 ## Features
 
